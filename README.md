@@ -1,22 +1,6 @@
 <div align="center">
 
-<table>
-<tr>
-<td width="190" align="center">
-<img src="https://github.com/shobithmc5-coder.png" width="170" alt="Shobith MC" />
-</td>
-<td align="left">
-<h1>Hi, I'm Shobith MC 👋</h1>
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Computer+Science+Student;Learning+HTML%2C+CSS+%26+JavaScript;Exploring+Python+%26+AI;Building+Full-Stack+Projects" alt="Typing SVG" />
-</a>
-<p><strong>Aspiring Software Developer · Computer Science Student · Technology Enthusiast</strong></p>
-</td>
-</tr>
-</table>
-
-[![GitHub followers](https://img.shields.io/github/followers/shobithmc5-coder?label=Followers&style=for-the-badge&logo=github&color=0D1117)](https://github.com/shobithmc5-coder?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=shobithmc5-coder&label=Profile%20Views&color=00D9FF&style=for-the-badge)](https://github.com/shobithmc5-coder)
+<img src="https://raw.githubusercontent.com/shobithmc5-coder/shobithmc5-coder/main/shobith-neon-profile.png" alt="Shobith MC Neon Green Profile" width="100%" />
 
 </div>
 
