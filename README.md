@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shobithmc5-coder/shobithmc5-coder/main/neon-profile.gif" alt="Shobith MC Animated Neon Green Profile" width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./identity-mobile.svg">
+  <img src="./identity.svg" width="100%" alt="Shobith MC — Identity online. Aspiring Software Developer. CSE student // AI &amp; Full Stack.">
+</picture>
 
 </div>
 
