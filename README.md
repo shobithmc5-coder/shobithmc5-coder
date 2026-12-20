@@ -7,6 +7,15 @@
 
 </div>
 
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shobith-mc-1b183a429"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/shobith_m_c?gwpx=M2tiamh2NWd5d3Jy"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:shobithmc5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/shobithmc5-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
 ## 🚀 About Me
 
 - 🎓 Engineering student and Computer Science enthusiast
@@ -56,17 +65,10 @@ AI / ML Basics   █████░░░░░  50%
 Full-Stack       ████░░░░░░  40%
 ```
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="mailto:shobithmc5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/shobithmc5-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
 <div align="center">
 
 ### ⭐ If you like my work, consider following my journey!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D9FF,100:0066FF" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:12FC62,100:00451A" alt="Footer" />
 
 </div>
