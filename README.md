@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shobithmc5-coder/shobithmc5-coder/main/shobith-neon-profile.png" alt="Shobith MC Neon Green Profile" width="100%" />
+<img src="https://raw.githubusercontent.com/shobithmc5-coder/shobithmc5-coder/main/neon-profile.svg" alt="Shobith MC Animated Neon Green Profile" width="100%" />
 
 </div>
 
