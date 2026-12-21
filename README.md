@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./identity-mobile.svg">
-  <img src="./identity.svg" width="100%" alt="Shobith MC — Identity online. Aspiring Software Developer. CSE student // AI &amp; Full Stack.">
+  <img src="./identity.svg" width="100%" alt="Shobith MC — Aspiring Software Developer. CSE student // AI &amp; Full Stack.">
 </picture>
 
 </div>
