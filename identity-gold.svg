@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540">
 <title>Shobith MC — Aspiring Software Developer</title>
 <style>
-@keyframes light{0%,100%{opacity:0}3.2%,76%{opacity:1}80%{opacity:0}}
+@keyframes light{from{opacity:0}to{opacity:1}}
 @keyframes gleam{0%,22%,100%{opacity:1}8%{opacity:.76}}
 @keyframes turn{to{transform:rotate(360deg)}}
 @keyframes meter{0%,100%{opacity:.48}50%{opacity:1}}
 .tile{opacity:0}
 @media (prefers-reduced-motion:no-preference){
-@keyframes uncover{0%,100%{opacity:1}1.12%{opacity:.65;fill:#eebc57}3.2%,76%{opacity:0}80%{opacity:1}}
-.tile{animation:uncover 10s var(--d) infinite backwards}
-.in{animation:light 10s steps(5) var(--d) infinite backwards,gleam 5s var(--d) infinite}
+@keyframes uncover{0%{opacity:1}35%{opacity:.65;fill:#eebc57}100%{opacity:0}}
+.tile{animation:uncover .32s var(--d) backwards}
+.in{animation:light .32s steps(5) var(--d) backwards,gleam 5s var(--d) infinite}
 .arc{transform-origin:240px 240px;animation:turn 7s linear infinite}
 .bar{animation:meter 3s infinite}
 }

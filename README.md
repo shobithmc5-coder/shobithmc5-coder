@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://github.com/shobithmc5-coder/shobithmc5-coder/raw/441faf4ccd2ab041d4041f7d37800b04ff3ce54f/identity-gold-mobile.svg">
-  <img src="https://github.com/shobithmc5-coder/shobithmc5-coder/raw/441faf4ccd2ab041d4041f7d37800b04ff3ce54f/identity-gold.svg" width="100%" alt="Shobith MC — Aspiring Software Developer. CSE student // AI &amp; Full Stack.">
+  <source media="(max-width: 600px)" srcset="https://github.com/shobithmc5-coder/shobithmc5-coder/raw/5386020040e1233b38aa7bd974a352b036edf580/identity-gold-mobile.svg">
+  <img src="https://github.com/shobithmc5-coder/shobithmc5-coder/raw/5386020040e1233b38aa7bd974a352b036edf580/identity-gold.svg" width="100%" alt="Shobith MC — Aspiring Software Developer. CSE student // AI &amp; Full Stack.">
 </picture>
 
 </div>
