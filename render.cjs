@@ -18,27 +18,34 @@ function render(){
  }
  const reveal=tiles.map((d,i)=>'<path class="tile" style="--d:'+i*65+'ms" d="'+d+'"/>').join('')
  const name=[...'SHOBITHMC'].map((letter,i)=>{
-   let path=''
-   glyphs[letter].forEach((row,y)=>{for(let x=0;x<5;x++)if(row&(16>>x))path+='M'+x*14+' '+y*14+'h13v13h-13Z'})
-   return `<path class="in" style="--d:${.4+i*.12}s" transform="translate(${(i%7)*84} ${i<7?66:180})" d="${path}"/>`
+   let pixels=''
+   glyphs[letter].forEach((row,y)=>{
+     for(let x=0;x<5;x++)if(row&(16>>x)){
+       const delay=250+i*155+y*54+x*19
+       pixels+='<rect class="in" style="--d:'+delay+'ms" x="'+x*14+'" y="'+y*14+'" width="13" height="13"/>'
+     }
+   })
+   return '<g transform="translate('+(i%7)*84+' '+(i<7?66:180)+')">'+pixels+'</g>'
  }).join('')
  for(const mobile of [false,true]){
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${mobile?'640 930':'1160 540'}">
 <title>Shobith MC — Aspiring Software Developer</title>
 <style>
-@keyframes light{0%{opacity:0;fill:#ad6d14}45%{opacity:1;fill:#ffca57}100%{opacity:1;fill:#fff}}
+@keyframes light{from{opacity:0}to{opacity:1}}
+@keyframes gleam{0%,22%,100%{fill:url(#metal)}8%{fill:#fff7da}}
 @keyframes turn{to{transform:rotate(360deg)}}
 @keyframes meter{0%,100%{opacity:.48}50%{opacity:1}}
 .tile{opacity:0}
 @media (prefers-reduced-motion:no-preference){
 @keyframes uncover{0%{opacity:1}35%{opacity:.65;fill:#eebc57}100%{opacity:0}}
 .tile{animation:uncover .32s var(--d) backwards}
-.in{animation:light .78s steps(6) var(--d) backwards}
+.in{animation:light .32s steps(5) var(--d) backwards,gleam 5s var(--d) infinite}
 .arc{transform-origin:240px 240px;animation:turn 7s linear infinite}
 .bar{animation:meter 3s infinite}
 }
 </style>
 <defs>
+<linearGradient id="metal" gradientUnits="userSpaceOnUse" x2="0" y2="97"><stop stop-color="#ffe099"/><stop offset=".28" stop-color="#fff1bc"/><stop offset=".62" stop-color="#e5a638"/><stop offset="1" stop-color="#ffda80"/></linearGradient>
 <linearGradient id="gold" x2="1" y2=".25"><stop stop-color="#ce9138"/><stop offset=".45" stop-color="#fff0b3"/><stop offset="1" stop-color="#e5aa41"/></linearGradient>
 <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12V0H12" stroke="#614719" stroke-width="1.1" fill="none"/></pattern>
 <radialGradient id="a"><stop stop-color="#51320c"/><stop offset="1" stop-color="#090705"/></radialGradient>
@@ -53,7 +60,7 @@ function render(){
 <g fill="none" stroke="#eebc57"><circle cx="240" cy="240" r="224" filter="url(#halo)" stroke-width="4" opacity=".45"/><circle cx="240" cy="240" r="224" stroke-width="1.5"/><circle class="arc" cx="240" cy="240" r="224" stroke="#fff6cb" stroke-width="2" stroke-dasharray="86 1322"/></g>
 </g>
 <g transform="translate(${mobile?'34 456':'544 22'})" fill="#ffcf70" font-family="Consolas,monospace" font-weight="bold">
-<g id="name" fill="#fff">${name}</g><use href="#name" filter="url(#halo)" opacity=".12"/>
+<g id="name" fill="url(#metal)">${name}</g><use href="#name" filter="url(#halo)" opacity=".12"/>
 <path d="M0 305H574" stroke="#ba8c40" stroke-width="2"/>
 <text fill="url(#gold)" y="349" font-size="30" letter-spacing="1">ASPIRING SOFTWARE DEVELOPER</text>
 <text y="388" fill="#e2cfaa" font-size="25" letter-spacing="1">CSE STUDENT // AI &amp; FULL STACK</text>
