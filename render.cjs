@@ -36,9 +36,11 @@ function render(){
 @keyframes turn{to{transform:rotate(360deg)}}
 @keyframes meter{0%,100%{opacity:.48}50%{opacity:1}}
 .tile{opacity:0}
-@media (prefers-reduced-motion:no-preference){
 @keyframes uncover{0%{opacity:1}35%{opacity:.65;fill:#eebc57}100%{opacity:0}}
 .tile{animation:uncover .32s var(--d) backwards}
+.in{animation:light .32s steps(5) var(--d) backwards}
+.bar{animation:meter 3s 1}
+@media (prefers-reduced-motion:no-preference){
 .in{animation:light .32s steps(5) var(--d) backwards,gleam 5s var(--d) infinite}
 .arc{transform-origin:240px 240px;animation:turn 7s linear infinite}
 .bar{animation:meter 3s infinite}
